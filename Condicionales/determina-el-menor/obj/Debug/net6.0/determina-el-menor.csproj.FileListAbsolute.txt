@@ -1,0 +1,15 @@
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\determina-el-menor.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\determina-el-menor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\determina-el-menor.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\determina-el-menor.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\determina-el-menor.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\bin\Debug\net6.0\determina-el-menor.exe
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\bin\Debug\net6.0\determina-el-menor.deps.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\bin\Debug\net6.0\determina-el-menor.runtimeconfig.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\bin\Debug\net6.0\determina-el-menor.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\bin\Debug\net6.0\determina-el-menor.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\determina-el-menor.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\refint\determina-el-menor.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\determina-el-menor.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\determina-el-menor.genruntimeconfig.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\determina-el-menor\obj\Debug\net6.0\ref\determina-el-menor.dll

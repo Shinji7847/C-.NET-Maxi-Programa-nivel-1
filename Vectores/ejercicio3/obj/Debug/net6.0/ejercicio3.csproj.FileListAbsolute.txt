@@ -1,0 +1,15 @@
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\bin\Debug\net6.0\ejercicio3.exe
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\bin\Debug\net6.0\ejercicio3.deps.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\bin\Debug\net6.0\ejercicio3.runtimeconfig.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\bin\Debug\net6.0\ejercicio3.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\bin\Debug\net6.0\ejercicio3.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\ejercicio3.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\ejercicio3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\ejercicio3.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\ejercicio3.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\ejercicio3.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\ejercicio3.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\refint\ejercicio3.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\ejercicio3.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\ejercicio3.genruntimeconfig.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Vectores\ejercicio3\obj\Debug\net6.0\ref\ejercicio3.dll

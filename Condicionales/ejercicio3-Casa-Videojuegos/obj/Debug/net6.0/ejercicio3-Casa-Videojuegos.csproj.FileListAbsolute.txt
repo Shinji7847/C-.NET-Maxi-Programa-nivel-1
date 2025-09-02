@@ -1,0 +1,15 @@
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\bin\Debug\net6.0\ejercicio3-Casa-Videojuegos.exe
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\bin\Debug\net6.0\ejercicio3-Casa-Videojuegos.deps.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\bin\Debug\net6.0\ejercicio3-Casa-Videojuegos.runtimeconfig.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\bin\Debug\net6.0\ejercicio3-Casa-Videojuegos.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\bin\Debug\net6.0\ejercicio3-Casa-Videojuegos.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\ejercicio3-Casa-Videojuegos.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\ejercicio3-Casa-Videojuegos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\ejercicio3-Casa-Videojuegos.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\ejercicio3-Casa-Videojuegos.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\ejercicio3-Casa-Videojuegos.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\ejercicio3-Casa-Videojuegos.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\refint\ejercicio3-Casa-Videojuegos.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\ejercicio3-Casa-Videojuegos.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\ejercicio3-Casa-Videojuegos.genruntimeconfig.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\Condicionales\ejercicio3-Casa-Videojuegos\obj\Debug\net6.0\ref\ejercicio3-Casa-Videojuegos.dll

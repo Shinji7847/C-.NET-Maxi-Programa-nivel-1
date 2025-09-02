@@ -1,0 +1,15 @@
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\calcular-sueldo.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\calcular-sueldo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\calcular-sueldo.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\calcular-sueldo.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\calcular-sueldo.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\bin\Debug\net6.0\calcular-sueldo.exe
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\bin\Debug\net6.0\calcular-sueldo.deps.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\bin\Debug\net6.0\calcular-sueldo.runtimeconfig.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\bin\Debug\net6.0\calcular-sueldo.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\bin\Debug\net6.0\calcular-sueldo.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\calcular-sueldo.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\refint\calcular-sueldo.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\calcular-sueldo.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\calcular-sueldo.genruntimeconfig.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\calcular-sueldo\obj\Debug\net6.0\ref\calcular-sueldo.dll

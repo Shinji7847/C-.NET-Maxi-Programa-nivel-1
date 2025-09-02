@@ -1,0 +1,15 @@
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\bin\Debug\net6.0\tiempo-de-viaje.exe
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\bin\Debug\net6.0\tiempo-de-viaje.deps.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\bin\Debug\net6.0\tiempo-de-viaje.runtimeconfig.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\bin\Debug\net6.0\tiempo-de-viaje.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\bin\Debug\net6.0\tiempo-de-viaje.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\tiempo-de-viaje.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\tiempo-de-viaje.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\tiempo-de-viaje.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\tiempo-de-viaje.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\tiempo-de-viaje.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\tiempo-de-viaje.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\refint\tiempo-de-viaje.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\tiempo-de-viaje.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\tiempo-de-viaje.genruntimeconfig.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\tiempo-de-viaje\obj\Debug\net6.0\ref\tiempo-de-viaje.dll

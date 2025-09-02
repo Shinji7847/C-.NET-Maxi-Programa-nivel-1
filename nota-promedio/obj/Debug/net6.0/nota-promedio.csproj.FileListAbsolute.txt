@@ -1,0 +1,15 @@
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\bin\Debug\net6.0\nota-promedio.exe
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\bin\Debug\net6.0\nota-promedio.deps.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\bin\Debug\net6.0\nota-promedio.runtimeconfig.json
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\bin\Debug\net6.0\nota-promedio.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\bin\Debug\net6.0\nota-promedio.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\nota-promedio.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\nota-promedio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\nota-promedio.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\nota-promedio.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\nota-promedio.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\nota-promedio.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\refint\nota-promedio.dll
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\nota-promedio.pdb
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\nota-promedio.genruntimeconfig.cache
+C:\Users\usuario\Desktop\Programación Maxi Programa\Curso C# Nivel 1\nota-promedio\obj\Debug\net6.0\ref\nota-promedio.dll
